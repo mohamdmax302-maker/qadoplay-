@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171044">
+<title>قدو بلي | QadoPlay</title>
+<style>
+:root{--bg:#100d2b;--panel:#1b1650;--panel2:#241d68;--accent:#8d7cff;--accent2:#b7adff;--text:#f7f5ff;--muted:#b9b4d9;--line:#39316f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -10%,#393080 0,transparent 35%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:5;background:#130f35ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.wrap{width:min(1100px,92%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 0}.brand{font-weight:900;font-size:24px;letter-spacing:.2px}.brand span{color:var(--accent2)}.tag{color:var(--muted);font-size:12px;margin-top:3px}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,.navbtn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer}button.active,button:hover{background:var(--accent);color:#100d2b;border-color:var(--accent)}
+.hero{padding:42px 0 24px}.heroBox{background:linear-gradient(120deg,#282064,#171344 70%);border:1px solid #4a4190;border-radius:24px;padding:30px;overflow:hidden;position:relative}.heroBox:after{content:"PS5";position:absolute;left:20px;bottom:-25px;font-size:100px;font-weight:1000;color:#ffffff0b;direction:ltr}.eyebrow{color:var(--accent2);font-weight:800}.hero h1{font-size:clamp(28px,5vw,44px);margin:10px 0}.hero p{color:var(--muted);max-width:600px;line-height:1.8;margin:0}
+.searchrow{display:flex;gap:10px;margin-top:22px;max-width:650px}input{width:100%;background:#100d2b;border:1px solid var(--line);color:white;padding:14px 16px;border-radius:13px;font-size:16px;outline:none}input:focus{border-color:var(--accent)}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:26px 0 14px}.sectionhead h2{font-size:21px;margin:0}.muted{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:linear-gradient(155deg,#211b5a,#17133e);border:1px solid var(--line);border-radius:18px;overflow:hidden}.cover{height:135px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#6355cb,#282064 58%,#17133e);font-size:40px;font-weight:1000;letter-spacing:2px;color:#e5e0ff}.info{padding:15px}.info h3{margin:0 0 6px;font-size:17px}.info p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.pill{font-size:11px;background:#332b78;color:#ddd7ff;padding:5px 9px;border-radius:30px}.card a{display:inline-block;color:var(--accent2);text-decoration:none;font-weight:800;font-size:13px;margin-top:8px}.empty{display:none;text-align:center;color:var(--muted);padding:30px}
+footer{border-top:1px solid var(--line);margin-top:45px;padding:24px 0;color:var(--muted);font-size:12px;line-height:1.8}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:flex-start;flex-direction:column}.heroBox{padding:23px}.cover{height:115px}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.searchrow{flex-direction:column}.hero{padding-top:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+ <div><div class="brand">قدو بلي <span>| QadoPlay</span></div><div class="tag">دليلك لألعاب PlayStation 5</div></div>
+ <nav><button class="active" data-filter="all">الرئيسية</button><button data-filter="action">أكشن</button><button data-filter="adventure">مغامرات</button><button data-filter="sport">رياضة</button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="heroBox">
+ <div class="eyebrow">PLAYSTATION 5</div><h1>عالم ألعاب PS5، بمكان واحد</h1>
+ <p>اكتشف الألعاب، ابحث عن عنوانك المفضل، وتعرّف على التصنيفات. روابط التفاصيل تقود إلى صفحات الناشرين الرسمية.</p>
+ <div class="searchrow"><input id="search" type="search" placeholder="ابحث عن لعبة..." aria-label="ابحث عن لعبة"><button id="clear">مسح البحث</button></div>
+</div></section>
+<div class="sectionhead"><h2>ألعاب مختارة</h2><span class="muted" id="count">6 ألعاب</span></div>
+<div class="filters"><button class="active" data-filter="all">الكل</button><button data-filter="action">أكشن</button><button data-filter="adventure">مغامرات</button><button data-filter="sport">رياضة</button></div>
+<section class="grid" id="games">
+<article class="card" data-category="action" data-name="marvel spider-man 2 سبايدرمان 2"><div class="cover">SPIDER-MAN</div><div class="info"><h3>Marvel’s Spider-Man 2</h3><p>مغامرة أكشن في عالم مفتوح من عالم مارفل.</p><div class="meta"><span class="pill">PS5</span><span class="pill">أكشن</span></div><a href="https://www.playstation.com/games/marvels-spider-man-2/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+<article class="card" data-category="adventure" data-name="astro bot استرو بوت"><div class="cover">ASTRO BOT</div><div class="info"><h3>Astro Bot</h3><p>مغامرة منصات مليئة بالمراحل والأفكار المرحة.</p><div class="meta"><span class="pill">PS5</span><span class="pill">مغامرات</span></div><a href="https://www.playstation.com/games/astro-bot/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+<article class="card" data-category="action" data-name="god of war ragnarok اله الحرب"><div class="cover">GOD OF WAR</div><div class="info"><h3>God of War Ragnarök</h3><p>رحلة أكشن ومغامرة في العوالم الإسكندنافية.</p><div class="meta"><span class="pill">PS5</span><span class="pill">أكشن</span></div><a href="https://www.playstation.com/games/god-of-war-ragnarok/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+<article class="card" data-category="sport" data-name="ea sports fc 25 كرة قدم"><div class="cover">FC</div><div class="info"><h3>EA SPORTS FC</h3><p>تجربة كرة قدم وتشكيل فريقك المفضل.</p><div class="meta"><span class="pill">PS5</span><span class="pill">رياضة</span></div><a href="https://www.ea.com/games/ea-sports-fc" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+<article class="card" data-category="adventure" data-name="horizon forbidden west هورايزن"><div class="cover">HORIZON</div><div class="info"><h3>Horizon Forbidden West</h3><p>استكشف عالماً واسعاً مليئاً بالأسرار والآلات.</p><div class="meta"><span class="pill">PS5</span><span class="pill">مغامرات</span></div><a href="https://www.playstation.com/games/horizon-forbidden-west/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+<article class="card" data-category="action" data-name="ratchet clank rift apart راتشت"><div class="cover">RATCHET</div><div class="info"><h3>Ratchet & Clank: Rift Apart</h3><p>مغامرة سريعة بين عوالم وأبعاد مختلفة.</p><div class="meta"><span class="pill">PS5</span><span class="pill">أكشن</span></div><a href="https://www.playstation.com/games/ratchet-and-clank-rift-apart/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></div></article>
+</section>
+<div class="empty" id="empty">ماكو ألعاب تطابق بحثك.</div>
+</main>
+<footer><div class="wrap">© 2026 QadoPlay — موقع مستقل لاستعراض معلومات الألعاب. PlayStation وعلاماتها التجارية مملوكة لأصحابها. لا نستضيف ملفات ألعاب أو نسخاً غير مرخّصة.</div></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')], search=document.getElementById('search'), count=document.getElementById('count'), empty=document.getElementById('empty');
+let category='all';
+function update(){let q=search.value.trim().toLowerCase(),visible=0;cards.forEach(c=>{let ok=(category==='all'||c.dataset.category===category)&&(!q||c.dataset.name.includes(q)||c.innerText.toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)visible++});count.textContent=visible+' ألعاب';empty.style.display=visible?'none':'block'}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter===category));update()}));
+search.addEventListener('input',update);document.getElementById('clear').addEventListener('click',()=>{search.value='';update()});
+</script>
+</body></html>
